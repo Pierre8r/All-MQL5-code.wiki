@@ -1,1 +1,12 @@
-Welcome to the All-MQL5-code wiki!
+# lkjlkj # 
+## gdfgf ## 
+dggfdgdfg   
+ dsqdqsdqsdqsd   
+ qsdsqd    
+qsdqsdqsd      
+
+***
+
+***
+qsdqsdqsd
+***
